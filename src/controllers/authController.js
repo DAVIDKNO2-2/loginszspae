@@ -1,8 +1,6 @@
 // src/controllers/authController.js
 
-const { PrismaClient } = require('@prisma/client');
-const prisma = new PrismaClient();
-
+const prisma = require('../utils/prisma');
 const bcrypt = require('bcrypt');
 const crypto = require('crypto');
 
